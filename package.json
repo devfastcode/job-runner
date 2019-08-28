@@ -1,1 +1,1 @@
-{"name":"job-runner","version":"0.1.0","private":false,"engines":{"node":">=12"}}
+{"name":"job-runner","version":"1.2.0","private":false,"scripts":{"test":"node test.js && node queue.test.js","start":"node cli.js"},"engines":{"node":">=12"}}
